@@ -1,0 +1,12 @@
+{
+    "name": "phl/engine",
+    "description": "PHL 3.0 — Esnek, sıfır bağımlılıklı, klasör dayatmayan tek dosyalık PHP 8.2+ şablon motoru (.phl)",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "classmap": ["Phl.php"]
+    }
+}
